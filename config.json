@@ -1,0 +1,15 @@
+{
+  "days": 30,
+  "maxDailyChange": 15,
+  "decimals": 2,
+  "metals": [
+    { "key": "copper", "name": "Bakır", "source": "LME", "field": "LME_Cu_cash", "currency": "USD", "unit": "USD/t", "toKg": 0.001 },
+    { "key": "aluminium", "name": "Alüminyum", "source": "LME", "field": "LME_Al_cash", "currency": "USD", "unit": "USD/t", "toKg": 0.001 },
+    { "key": "zinc", "name": "Çinko", "source": "LME", "field": "LME_Zn_cash", "currency": "USD", "unit": "USD/t", "toKg": 0.001 },
+    { "key": "lead", "name": "Kurşun", "source": "LME", "field": "LME_Pb_cash", "currency": "USD", "unit": "USD/t", "toKg": 0.001 },
+    { "key": "nickel", "name": "Nikel", "source": "LME", "field": "LME_Ni_cash", "currency": "USD", "unit": "USD/t", "toKg": 0.001 },
+    { "key": "tin", "name": "Kalay", "source": "LME", "field": "LME_Sn_cash", "currency": "USD", "unit": "USD/t", "toKg": 0.001 },
+    { "key": "brass", "name": "Pirinç (MS 63/37)", "source": "Almanya", "field": "MB_MS_63_37", "currency": "EUR", "unit": "EUR/100 kg", "toKg": 0.01 },
+    { "key": "bronze", "name": "Bronz (94/6)", "source": "Almanya", "field": "MB_bronze_94_6", "currency": "EUR", "unit": "EUR/100 kg", "toKg": 0.01 }
+  ]
+}
