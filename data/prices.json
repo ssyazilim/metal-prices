@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T08:29:42.460Z",
+  "updatedAt": "2026-12-11T21:54:21.608Z",
   "days": 30,
   "rows": [
     {
@@ -104,15 +104,15 @@
       "key": "bronze",
       "name": "Bronz (94/6)",
       "source": "Almanya",
-      "date": "2026-12-10",
-      "price": 860.64,
-      "change": 0.79,
+      "date": "2026-12-11",
+      "price": 843.27,
+      "change": -2.02,
       "low": 809.35,
-      "high": 948.87,
-      "exchangePrice": 1550,
+      "high": 946.08,
+      "exchangePrice": 1525,
       "exchangeUnit": "EUR/100 kg",
       "currency": "EUR",
-      "rate": 55.5253
+      "rate": 55.2962
     }
   ]
 }
