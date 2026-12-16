@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T01:03:27.600Z",
+  "updatedAt": "2026-12-16T15:55:19.342Z",
   "days": 30,
   "rows": [
     {
@@ -90,29 +90,29 @@
       "key": "brass",
       "name": "Pirinç (MS 63/37)",
       "source": "Almanya",
-      "date": "2026-12-15",
-      "price": 552.49,
-      "change": -1.21,
+      "date": "2026-12-16",
+      "price": 558.64,
+      "change": 1.11,
       "low": 552.49,
       "high": 617.14,
-      "exchangePrice": 1004,
+      "exchangePrice": 1016,
       "exchangeUnit": "EUR/100 kg",
       "currency": "EUR",
-      "rate": 55.029
+      "rate": 54.9839
     },
     {
       "key": "bronze",
       "name": "Bronz (94/6)",
       "source": "Almanya",
-      "date": "2026-12-15",
-      "price": 816.63,
-      "change": -1.48,
+      "date": "2026-12-16",
+      "price": 825.86,
+      "change": 1.13,
       "low": 809.35,
       "high": 921.27,
-      "exchangePrice": 1484,
+      "exchangePrice": 1502,
       "exchangeUnit": "EUR/100 kg",
       "currency": "EUR",
-      "rate": 55.029
+      "rate": 54.9839
     }
   ]
 }
